@@ -1,1 +1,3 @@
-Welcome to the VST wiki!
+
+![Verified Software Toolchain](http://vst.cs.princeton.edu/chain-small.jpg)
+
