@@ -7,3 +7,7 @@ This reference manual compatible with the forthcoming release 1.6 of the Verifie
 [test](test.html)
 
 ![](turnstile.png)
+
+<dl><dt>This<dd> is some text!</dl>
+<img src=turnstile.png>
+
