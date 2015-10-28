@@ -1,5 +1,5 @@
 
-![Verified Software Toolchain](img/chain-small.jpg)
+![Verified Software Toolchain](wiki/img/chain-small.jpg)
 
 
 * [VST web site](http://vst.cs.princeton.edu)
